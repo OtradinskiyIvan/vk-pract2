@@ -20,7 +20,7 @@
 
 ## 3. Архитектура (draw.io безальтернативно)
 
-![Архитектура решения](architecture.png)
+![Архитектура решения](drawio/architecture.drawio.png)
 
 Исходник схемы приложен в репозиторий: `architecture.drawio`.
 
