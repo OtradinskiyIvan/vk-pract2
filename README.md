@@ -20,5 +20,20 @@
 └── src				# python скрипты
     └── scd2_consumer.py
 ```
-
-
+## Запуск проекта
+Создаем виртуальное окружение:
+```
+python3 -m venv .venv && source .venv/bin/activate
+```
+Устанавливаем зависимости для консьюмер скрипта:
+```
+pip install requirements.txt
+```
+Разворачиваем docker compose
+```
+docker compose up -d
+```
+Запускаем консьюмера
+```
+python src/scd2_consumer.py
+```
