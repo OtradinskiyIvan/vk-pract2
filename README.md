@@ -27,7 +27,7 @@ python3 -m venv .venv && source .venv/bin/activate
 ```
 Устанавливаем зависимости для консьюмер скрипта:
 ```
-pip install requirements.txt
+pip install -r requirements.txt
 ```
 Разворачиваем docker compose
 ```
